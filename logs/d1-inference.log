@@ -1,0 +1,6 @@
+Input: data\lolv1\test\low\1.png | RGB 600 x 400 | device: cuda
+Zero-DCE++: C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\results\d1\1_zero_dcepp.png
+CLAHE: C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\results\d1\1_clahe.png
+Gamma (0.45): C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\results\d1\1_gamma.png
+SCI (medium): C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\results\d1\1_sci.png
+Comparison: C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\figures\d1_comparison.png

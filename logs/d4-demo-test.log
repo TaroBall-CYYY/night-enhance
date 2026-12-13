@@ -1,0 +1,427 @@
+PS> .\demo\run_demo.bat --no-browser
+2026-12-13 00:43:04,767 Loaded four methods on cuda in 0.094 s
+* Running on local URL:  http://127.0.0.1:7860
+* To create a public link, set `share=True` in `launch()`.
+2026-12-13 00:43:39,870 image road_001.jpg zero_dcepp 219.789 ms
+2026-12-13 00:43:40,624 comparison road_001.jpg five panels 64.036 ms
+2026-12-13 00:43:43,633 video road_001.webm zero_dcepp 274 frames 2.571 s 106.59 fps
+2026-12-13 00:45:06,048 image road_001.jpg zero_dcepp 11.825 ms
+2026-12-13 00:45:07,098 comparison road_001.jpg five panels 29.282 ms
+2026-12-13 00:45:10,177 video road_001.webm zero_dcepp 274 frames 2.600 s 105.37 fps
+2026-12-13 00:45:11,414 batch zero_dcepp 5 images 372.778 ms
+2026-12-13 00:45:12,689 single: 请上传图片或点击内置示例。
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\demo\app.py", line 52, in wrapper
+    return function(*args)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\demo\app.py", line 110, in single
+    raise ValueError('请上传图片或点击内置示例。')
+ValueError: 请上传图片或点击内置示例。
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\gradio\queueing.py", line 870, in process_events
+    response = await route_utils.call_process_api(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\gradio\route_utils.py", line 417, in call_process_api
+    output = await app.get_blocks().process_api(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\gradio\blocks.py", line 2698, in process_api
+    result = await self.call_function(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\gradio\blocks.py", line 1963, in call_function
+    prediction = await anyio.to_thread.run_sync(  # type: ignore
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\gradio\utils.py", line 1116, in wrapper
+    response = f(*args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\demo\app.py", line 56, in wrapper
+    raise gr.Error(message) from error
+gradio.exceptions.Error: '请上传图片或点击内置示例。'
+2026-12-13 00:49:13,905 batch: cannot identify image file 'C:\\Users\\ASUS\\AppData\\Local\\Temp\\gradio\\e9e96a9c7176804bdc9031978bf44798d67f1c65041cfaeca775fac1707bd296\\bad.png'
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\demo\app.py", line 52, in wrapper
+    return function(*args)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\demo\app.py", line 157, in batch
+    enhanced = enhancers[method](read_rgb(source))
+                                 ^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\code\infer.py", line 25, in read_rgb
+    with Image.open(path) as image:
+         ^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\PIL\Image.py", line 3730, in open
+    raise UnidentifiedImageError(msg)
+PIL.UnidentifiedImageError: cannot identify image file 'C:\\Users\\ASUS\\AppData\\Local\\Temp\\gradio\\e9e96a9c7176804bdc9031978bf44798d67f1c65041cfaeca775fac1707bd296\\bad.png'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\gradio\queueing.py", line 870, in process_events
+    response = await route_utils.call_process_api(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\gradio\route_utils.py", line 417, in call_process_api
+    output = await app.get_blocks().process_api(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\gradio\blocks.py", line 2698, in process_api
+    result = await self.call_function(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\gradio\blocks.py", line 1963, in call_function
+    prediction = await anyio.to_thread.run_sync(  # type: ignore
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\gradio\utils.py", line 1116, in wrapper
+    response = f(*args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\demo\app.py", line 56, in wrapper
+    raise gr.Error(message) from error
+gradio.exceptions.Error: '图片无法读取，请换用常见格式的图片。'
+2026-12-13 00:49:14,020 image road_002.jpg gamma 5.440 ms
+2026-12-13 00:49:24,283 batch: cannot identify image file 'C:\\Users\\ASUS\\AppData\\Local\\Temp\\gradio\\e9e96a9c7176804bdc9031978bf44798d67f1c65041cfaeca775fac1707bd296\\bad.png'
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\demo\app.py", line 52, in wrapper
+    return function(*args)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\demo\app.py", line 157, in batch
+    enhanced = enhancers[method](read_rgb(source))
+                                 ^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\code\infer.py", line 25, in read_rgb
+    with Image.open(path) as image:
+         ^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\PIL\Image.py", line 3730, in open
+    raise UnidentifiedImageError(msg)
+PIL.UnidentifiedImageError: cannot identify image file 'C:\\Users\\ASUS\\AppData\\Local\\Temp\\gradio\\e9e96a9c7176804bdc9031978bf44798d67f1c65041cfaeca775fac1707bd296\\bad.png'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\gradio\queueing.py", line 870, in process_events
+    response = await route_utils.call_process_api(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\gradio\route_utils.py", line 417, in call_process_api
+    output = await app.get_blocks().process_api(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\gradio\blocks.py", line 2698, in process_api
+    result = await self.call_function(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\gradio\blocks.py", line 1963, in call_function
+    prediction = await anyio.to_thread.run_sync(  # type: ignore
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\gradio\utils.py", line 1116, in wrapper
+    response = f(*args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\demo\app.py", line 56, in wrapper
+    raise gr.Error(message) from error
+gradio.exceptions.Error: '图片无法读取，请换用常见格式的图片。'
+2026-12-13 00:49:24,401 image road_002.jpg gamma 5.196 ms
+2026-12-13 00:49:24,815 comparison road_002.jpg five panels 46.037 ms
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\gradio\queueing.py", line 870, in process_events
+    response = await route_utils.call_process_api(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\gradio\route_utils.py", line 417, in call_process_api
+    output = await app.get_blocks().process_api(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\gradio\blocks.py", line 2692, in process_api
+    inputs = await self.preprocess_data(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\gradio\blocks.py", line 2167, in preprocess_data
+    inputs_cached = data_model.model_validate(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\pydantic\main.py", line 792, in model_validate
+    return cls.__pydantic_validator__.validate_python(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+pydantic_core._pydantic_core.ValidationError: 1 validation error for FileData
+  Value error, The 'meta' field must be explicitly provided in the input data and be equal to {'_type': 'gradio.FileData'}. [type=value_error, input_value={'video': {'path': 'C:\\U...e': 'gradio.FileData'}}}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/value_error
+2026-12-13 00:49:40,678 batch: cannot identify image file 'C:\\Users\\ASUS\\AppData\\Local\\Temp\\gradio\\e9e96a9c7176804bdc9031978bf44798d67f1c65041cfaeca775fac1707bd296\\bad.png'
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\demo\app.py", line 52, in wrapper
+    return function(*args)
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\demo\app.py", line 157, in batch
+    enhanced = enhancers[method](read_rgb(source))
+                                 ^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\code\infer.py", line 25, in read_rgb
+    with Image.open(path) as image:
+         ^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\PIL\Image.py", line 3730, in open
+    raise UnidentifiedImageError(msg)
+PIL.UnidentifiedImageError: cannot identify image file 'C:\\Users\\ASUS\\AppData\\Local\\Temp\\gradio\\e9e96a9c7176804bdc9031978bf44798d67f1c65041cfaeca775fac1707bd296\\bad.png'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\gradio\queueing.py", line 870, in process_events
+    response = await route_utils.call_process_api(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\gradio\route_utils.py", line 417, in call_process_api
+    output = await app.get_blocks().process_api(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\gradio\blocks.py", line 2698, in process_api
+    result = await self.call_function(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\gradio\blocks.py", line 1963, in call_function
+    prediction = await anyio.to_thread.run_sync(  # type: ignore
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\anyio\to_thread.py", line 65, in run_sync
+    return await get_async_backend().run_sync_in_worker_thread(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 2779, in run_sync_in_worker_thread
+    return await future
+           ^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\anyio\_backends\_asyncio.py", line 1124, in run
+    result = context.run(func, *args)
+             ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\.venv\Lib\site-packages\gradio\utils.py", line 1116, in wrapper
+    response = f(*args, **kwargs)
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\demo\app.py", line 56, in wrapper
+    raise gr.Error(message) from error
+gradio.exceptions.Error: '图片无法读取，请换用常见格式的图片。'
+2026-12-13 00:49:40,732 image road_002.jpg gamma 4.989 ms
+2026-12-13 00:49:41,143 comparison road_002.jpg five panels 41.752 ms
+2026-12-13 00:49:43,566 video road_001.webm sci 274 frames 1.986 s 137.93 fps
+2026-12-13 00:49:44,275 batch clahe 2 images 178.250 ms
+
+[D4 / D6 acceptance records]
+2026-12-13 00:52:38 +08:00
+Clean project copy: C:\Users\ASUS\AppData\Local\Temp\Night Enhance Verify 016597f2
+
+[RTX 5080 / Playwright + Edge browser verification]
+WARN `--no-project` was provided, but no project was found
+Opened http://127.0.0.1:7860
+image: 增强耗时 11.83 ms (browser 0.86 s)
+compare: 四种方法合计 29.28 ms (browser 0.32 s)
+video: 274 帧 · 2.60 秒 · 105.4 帧/秒 (browser 2.89 s)
+Video dimensions [(854, 481), (1708, 480), (854, 480)]
+batch: 已处理 5 张 · 372.8 ms (browser 0.85 s)
+Downloaded valid ZIP: 001_road_001_zero_dcepp.png, 002_road_002_zero_dcepp.png, 003_road_003_zero_dcepp.png, 004_1_zero_dcepp.png, 005_179_zero_dcepp.png
+PASS: empty image input shows Chinese error and site stays usable
+External requests blocked: 0
+
+[Independent uploads and invalid input verification]
+Loaded as API: http://127.0.0.1:7860/
+PASS malformed image -> friendly batch error
+PASS uploaded image -> Gamma slider: 增强耗时 4.99 ms
+PASS uploaded image -> four methods: 四种方法合计 41.75 ms
+PASS uploaded WebM -> two SCI MP4: 274 帧 · 1.99 秒 · 137.9 帧/秒
+PASS uploaded images -> CLAHE ZIP: 已处理 2 张 · 178.3 ms
+
+[Clean directory / fresh .venv / D1-D3 reproduction]
+Clean portable copy at C:\Users\ASUS\AppData\Local\Temp\Night Enhance Verify 016597f2 No .venv or results copied. PS> uv venv --python 3.12.13 .venv
+Using CPython 3.12.13
+Creating virtual environment at: .venv
+Activate with: .venv\Scripts\activate
+PS> uv pip install --python .\.venv\Scripts\python.exe torch==2.9.1 torchvision==0.24.1 --index-url https://download.pytorch.org/whl/cu128
+Resolved 13 packages in 1.11s
+Installed 13 packages in 1.95s
+ + filelock==4.2.4
+ + fsspec==2026.9.0
+ + jinja2==3.1.6
+ + markupsafe==3.0.3
+ + mpmath==1.3.0
+ + networkx==3.7
+ + numpy==2.5.4
+ + pillow==13.0.0
+ + setuptools==78.1.0
+ + sympy==1.14.0
+ + torch==2.9.1+cu128
+ + torchvision==0.24.1+cu128
+ + typing-extensions==4.16.0
+PS> uv pip install --python .\.venv\Scripts\python.exe -r requirements.txt
+Resolved 108 packages in 341ms
+Installed 95 packages in 1.28s
+ + absl-py==2.5.1
+ + accelerate==1.16.0
+ + addict==2.4.0
+ + annotated-doc==0.0.7
+ + annotated-types==0.8.0
+ + anyio==4.16.0
+ + bitsandbytes==0.51.0
+ + brotli==1.2.1
+ + certifi==2026.11.20
+ + charset-normalizer==3.5.3
+ + click==8.5.1
+ + colorama==0.4.6
+ + contourpy==1.4.0
+ + cycler==0.12.1
+ + datasets==5.2.0
+ + dill==0.4.1
+ + einops==0.8.2
+ + facexlib==0.3.0
+ + fastapi==0.168.0
+ + filterpy==2.0.0
+ + fonttools==4.69.1
+ + ftfy==6.3.1
+ + future==1.0.0
+ + gradio==6.33.0
+ + gradio-client==2.7.2
+ + groovy==0.1.2
+ + grpcio==1.86.0
+ + h11==0.16.0
+ + hf-gradio==0.4.1
+ + hf-xet==1.8.2
+ + httpcore==1.0.9
+ + httpcore2==2.18.1
+ + httpx==0.29.0
+ + httpx2==2.18.1
+ + huggingface-hub==2.7.0
+ + idna==3.22
+ + imageio==2.38.2
+ + imageio-ffmpeg==0.6.0
+ + kernels==0.19.1
+ + kiwisolver==1.5.1
+ + lazy-loader==0.6
+ + llvmlite==0.50.0
+ + markdown==3.11.4
+ + markdown-it-py==4.3.0
+ + matplotlib==3.11.2
+ + mdurl==0.1.2
+ + multiprocess==0.70.19
+ + numba==0.68.1
+ + opencv-python==5.1.0.95
+ + opencv-python-headless==5.1.0.95
+ + opentelemetry-api==1.46.1
+ + orjson==3.13.0
+ + packaging==26.4
+ + pandas==3.1.2
+ + protobuf==7.37.0
+ + psutil==7.2.2
+ + pyarrow==26.0.1
+ + pydantic==2.14.4
+ + pydantic-core==2.50.5
+ + pydub==0.25.1
+ + pygments==2.21.0
+ + pyiqa==0.1.17
+ + pyparsing==3.3.3
+ + python-dateutil==4.0.0
+ + python-multipart==0.0.34
+ + pytz==2026.6
+ + pyyaml==6.0.4
+ + regex==2026.12.10
+ + requests==2.34.2
+ + rich==15.0.0
+ + safehttpx==0.1.7
+ + safetensors==0.8.0
+ + scikit-image==0.26.0
+ + scipy==1.18.1
+ + semantic-version==2.10.0
+ + sentencepiece==0.2.3
+ + shellingham==1.5.4
+ + starlette==1.10.0
+ + tensorboard==2.22.0
+ + tensorboard-data-server==0.7.2
+ + tifffile==2026.11.26
+ + timm==1.0.32
+ + tokenizers==0.23.3
+ + tomlkit==0.14.0
+ + tqdm==4.70.1
+ + transformers==5.27.1
+ + truststore==0.10.5
+ + typer==0.29.3
+ + typing-inspection==0.4.5
+ + tzdata==2026.6
+ + urllib3==2.8.0
+ + uvicorn==0.56.0
+ + wcwidth==0.9.6
+ + werkzeug==3.1.9
+ + xxhash==4.1.0
+Checked 108 packages in 4ms
+All installed packages are compatible
+PS> .\.venv\Scripts\python.exe code/infer.py data/lolv1/test/low/1.png --reference data/lolv1/test/high/1.png --methods zero_dcepp sci clahe gamma --device auto
+Input: data\lolv1\test\low\1.png | RGB 600 x 400 | device: cuda
+Zero-DCE++: C:\Users\ASUS\AppData\Local\Temp\Night Enhance Verify 016597f2\results\d1\1_zero_dcepp.png
+SCI (medium): C:\Users\ASUS\AppData\Local\Temp\Night Enhance Verify 016597f2\results\d1\1_sci.png
+CLAHE: C:\Users\ASUS\AppData\Local\Temp\Night Enhance Verify 016597f2\results\d1\1_clahe.png
+Gamma (0.45): C:\Users\ASUS\AppData\Local\Temp\Night Enhance Verify 016597f2\results\d1\1_gamma.png
+Comparison: C:\Users\ASUS\AppData\Local\Temp\Night Enhance Verify 016597f2\figures\d1_comparison.png
+PS> .\.venv\Scripts\python.exe -u code/batch_infer.py --device cuda --output results/repro/d2
+PyTorch 2.9.1+cu128; OpenCV 5.1.0; CPU threads 4; warm-ups 3 per size
+GPU: NVIDIA GeForce RTX 5080
+lol: 15 images
+  zero_dcepp / cpu: 15 timed, outputs saved=False
+  sci / cpu: 15 timed, outputs saved=False
+  clahe / cpu: 15 timed, outputs saved=True
+  gamma / cpu: 15 timed, outputs saved=True
+  zero_dcepp / cuda: 15 timed, outputs saved=True
+  sci / cuda: 15 timed, outputs saved=True
+night: 24 images
+  zero_dcepp / cpu: 24 timed, outputs saved=False
+  sci / cpu: 24 timed, outputs saved=False
+  clahe / cpu: 24 timed, outputs saved=True
+  gamma / cpu: 24 timed, outputs saved=True
+  zero_dcepp / cuda: 24 timed, outputs saved=True
+  sci / cuda: 24 timed, outputs saved=True
+Video road_001.webm: 274 frames, 854x480, 25 fps, 4 MP4
+PS> .\.venv\Scripts\python.exe -u code/evaluate.py --output results/repro/d2 --figures results/repro/figures
+LOLv1: 60 metric rows and 4 method summaries
+  zero_dcepp: PSNR 15.354980 dB, SSIM 0.57255191
+  sci: PSNR 14.853783 dB, SSIM 0.52740639
+  clahe: PSNR 9.132289 dB, SSIM 0.35650691
+  gamma: PSNR 13.379904 dB, SSIM 0.59479983
+d2_lol_grid.png: 3 samples x 6 panels
+d2_night_grid.png: 3 samples x 5 panels
+PS> .\.venv\Scripts\python.exe -u code/evaluate_noref.py --enhanced results/repro/d2 --output results/repro/d3
+NIQE | pyiqa 0.1.17 | torch 2.9.1+cu128 | CPU, 4 threads
+night input        n=24  NIQE 3.873850 ± 1.269898
+night zero_dcepp   n=24  NIQE 3.343575 ± 0.818256
+night sci          n=24  NIQE 3.659897 ± 0.799820
+night clahe        n=24  NIQE 3.480791 ± 0.954244
+night gamma        n=24  NIQE 3.465374 ± 0.844086
+lol   input        n=15  NIQE 6.749293 ± 1.109463
+lol   zero_dcepp   n=15  NIQE 7.792112 ± 1.127267
+lol   sci          n=15  NIQE 7.827611 ± 1.064753
+lol   clahe        n=15  NIQE 7.268362 ± 0.964108
+lol   gamma        n=15  NIQE 7.196449 ± 1.044817
+lol   high         n=15  NIQE 4.633932 ± 0.852274
+Wrote 210 scores and 11 summary rows to results\repro\d3
+PS> .\.venv\Scripts\python.exe -u code/plot_d3.py --d2 results/repro/d2 --d3 results/repro/d3 --figures results/repro/figures
+Saved d3_psnr_ssim_bar.png at 300 dpi
+Saved d3_niqe_bar.png at 300 dpi
+Saved d3_speed_bar.png at 300 dpi
+Saved d3_detail_crop.png at 300 dpi
+road_001 crop bounds (x1,y1,x2,y2): (115, 439, 595, 626)
+Saved d3_video_frames.png at 300 dpi
+Video zero-based frame indices: (50, 125, 200)
+Saved metrics_table.md
+
+[Clean directory / CPU fallback and occupied port]
+PS> $env:CUDA_VISIBLE_DEVICES = '-1'; .\demo\run_demo.bat --no-browser
+2026-12-13 00:46:02,343 Loaded four methods on cpu in 0.008 s
+* Running on local URL:  http://127.0.0.1:7861
+* To create a public link, set `share=True` in `launch()`.
+2026-12-13 00:46:25,564 image 1.png sci 8.731 ms
+
+[Acceptance notes]
+Browser-side video metadata: Edge reports the source WebM as 854x481. Stream inspection reports the two H.264 outputs as 854x480 (enhanced) and 1708x480 (side by side). The browser assertion allows the source display size and checks both generated sizes. The API check uses Gradio's VideoData upload shape. The corrected acceptance checks passed.
+PASS: both generated H.264 MP4s contain 274 frames. Four screenshots were captured and visually inspected.
+PASS: CPU instance used port 7861 with the GPU instance already on 7860. SCI returned a valid image on CPU in 8.731 ms. The BAT was tested with --no-browser, and browser interaction was verified separately.
+PASS: fresh install reproduced the original per-image PSNR, SSIM and NIQE values row for row.
+Both test processes were stopped. No active listener on ports 7860 or 7861 at the end of verification.

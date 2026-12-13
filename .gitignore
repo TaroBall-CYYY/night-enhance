@@ -1,0 +1,18 @@
+/.venv/
+__pycache__/
+*.py[cod]
+/.pytest_cache/
+/demo/*.bak
+/logs/demo-live.*.log
+/logs/demo-run*.log
+/results/repro/
+
+# Download these from the sources documented in docs/d1_data_and_weights.md.
+/data/zero_dcepp_epoch99.pth
+/data/sci_medium.pt
+/data/lolv1_test.zip
+/data/lolv1/
+
+# The course answer sheet is supplied separately.
+/report/图像处理与计算机视觉课程专用答题纸(1).docx
+~$*.docx

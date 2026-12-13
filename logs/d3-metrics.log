@@ -1,0 +1,174 @@
+D3 素材核对
+CC BY 5 / CC BY-SA 13 / CC0 5 / Public domain 2，合计 25，与 D2 文档一致。
+data/shenzhen exists: False
+PS> uv pip install --python .\.venv\Scripts\python.exe pyiqa matplotlib gradio
+WARN Fixing invalid version specifier by removing stray quotes (before: `>= '2.7'`; after: `>= 2.7`)
+WARN Fixing invalid version specifier by removing stray quotes (before: `>= '2.7'`; after: `>= 2.7`)
+Resolved 107 packages in 4.04s
+Downloading fonttools (2.8MiB)
+Downloading gradio (29.9MiB)
+Downloading pydantic-core (2.2MiB)
+Downloading hf-xet (4.0MiB)
+Downloading transformers (13.4MiB)
+Downloading pyarrow (27.7MiB)
+Downloading bitsandbytes (42.3MiB)
+Downloading matplotlib (8.9MiB)
+Downloading timm (2.7MiB)
+Downloading grpcio (5.1MiB)
+Downloading tensorboard (5.3MiB)
+Downloading sentencepiece (1.6MiB)
+Downloading opencv-python (45.7MiB)
+Downloading llvmlite (39.9MiB)
+Downloading numba (2.7MiB)
+Downloading pandas (10.2MiB)
+Downloading tokenizers (2.7MiB)
+Downloading kernels (2.5MiB)
+Downloading pyiqa (8.5MiB)
+ Downloaded sentencepiece
+ Downloaded pydantic-core
+ Downloaded kernels
+ Downloaded timm
+ Downloaded numba
+ Downloaded tokenizers
+ Downloaded fonttools
+ Downloaded hf-xet
+ Downloaded grpcio
+ Downloaded tensorboard
+ Downloaded pyiqa
+ Downloaded matplotlib
+ Downloaded pandas
+ Downloaded transformers
+ Downloaded pyarrow
+ Downloaded gradio
+ Downloaded llvmlite
+ Downloaded bitsandbytes
+ Downloaded opencv-python
+Prepared 77 packages in 42.36s
+Installed 87 packages in 1.36s
+ + absl-py==2.5.1
+ + accelerate==1.16.0
+ + addict==2.4.0
+ + annotated-doc==0.0.7
+ + annotated-types==0.8.0
+ + anyio==4.16.0
+ + bitsandbytes==0.51.0
+ + brotli==1.2.1
+ + certifi==2026.11.20
+ + charset-normalizer==3.5.3
+ + click==8.5.1
+ + colorama==0.4.6
+ + contourpy==1.4.0
+ + cycler==0.12.1
+ + datasets==5.2.0
+ + dill==0.4.1
+ + einops==0.8.2
+ + facexlib==0.3.0
+ + fastapi==0.168.0
+ + filterpy==2.0.0
+ + fonttools==4.69.1
+ + ftfy==6.3.1
+ + future==1.0.0
+ + gradio==6.33.0
+ + gradio-client==2.7.2
+ + groovy==0.1.2
+ + grpcio==1.86.0
+ + h11==0.16.0
+ + hf-gradio==0.4.1
+ + hf-xet==1.8.2
+ + httpcore==1.0.9
+ + httpcore2==2.18.1
+ + httpx==0.29.0
+ + httpx2==2.18.1
+ + huggingface-hub==2.7.0
+ + idna==3.22
+ + kernels==0.19.1
+ + kiwisolver==1.5.1
+ + llvmlite==0.50.0
+ + markdown==3.11.4
+ + markdown-it-py==4.3.0
+ + matplotlib==3.11.2
+ + mdurl==0.1.2
+ + multiprocess==0.70.19
+ + numba==0.68.1
+ + opencv-python==5.1.0.95
+ + opentelemetry-api==1.46.1
+ + orjson==3.13.0
+ + pandas==3.1.2
+ + protobuf==7.37.0
+ + psutil==7.2.2
+ + pyarrow==26.0.1
+ + pydantic==2.14.4
+ + pydantic-core==2.50.5
+ + pydub==0.25.1
+ + pygments==2.21.0
+ + pyiqa==0.1.17
+ + pyparsing==3.3.3
+ + python-dateutil==4.0.0
+ + python-multipart==0.0.34
+ + pytz==2026.6
+ + pyyaml==6.0.4
+ + regex==2026.12.10
+ + requests==2.34.2
+ + rich==15.0.0
+ + safehttpx==0.1.7
+ + safetensors==0.8.0
+ + semantic-version==2.10.0
+ + sentencepiece==0.2.3
+ + shellingham==1.5.4
+ + starlette==1.10.0
+ + tensorboard==2.22.0
+ + tensorboard-data-server==0.7.2
+ + timm==1.0.32
+ + tokenizers==0.23.3
+ + tomlkit==0.14.0
+ + tqdm==4.70.1
+ + transformers==5.27.1
+ + truststore==0.10.5
+ + typer==0.29.3
+ + typing-inspection==0.4.5
+ + tzdata==2026.6
+ + urllib3==2.8.0
+ + uvicorn==0.56.0
+ + wcwidth==0.9.6
+ + werkzeug==3.1.9
+ + xxhash==4.1.0
+Checked 108 packages in 5ms
+All installed packages are compatible
+Downloading: "https://huggingface.co/chaofengc/IQA-PyTorch-Weights/resolve/main/niqe_modelparameters.mat" to C:\Users\ASUS\.cache\torch\hub\pyiqa\niqe_modelparameters.mat
+
+
+  0%|          | 0.00/8.15k [00:00<?, ?B/s]
+100%|��������������������| 8.15k/8.15k [00:00<00:00, 16.2MB/s]
+tensor(6.4368, dtype=torch.float64)
+2.9.1+cu128 True
+PS> .\.venv\Scripts\python.exe -u code/evaluate_noref.py
+NIQE | pyiqa 0.1.17 | torch 2.9.1+cu128 | CPU, 4 threads
+night input        n=24  NIQE 3.873850 ± 1.269898
+night zero_dcepp   n=24  NIQE 3.343575 ± 0.818256
+night sci          n=24  NIQE 3.659897 ± 0.799820
+night clahe        n=24  NIQE 3.480791 ± 0.954244
+night gamma        n=24  NIQE 3.465374 ± 0.844086
+lol   input        n=15  NIQE 6.749293 ± 1.109463
+lol   zero_dcepp   n=15  NIQE 7.792112 ± 1.127267
+lol   sci          n=15  NIQE 7.827611 ± 1.064753
+lol   clahe        n=15  NIQE 7.268362 ± 0.964108
+lol   gamma        n=15  NIQE 7.196449 ± 1.044817
+lol   high         n=15  NIQE 4.633932 ± 0.852274
+Wrote 210 scores and 11 summary rows to C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\results\d3
+PS> .\.venv\Scripts\python.exe -u code/plot_d3.py
+Saved d3_psnr_ssim_bar.png at 300 dpi
+Saved d3_niqe_bar.png at 300 dpi
+Saved d3_speed_bar.png at 300 dpi
+Saved d3_detail_crop.png at 300 dpi
+road_001 crop bounds (x1,y1,x2,y2): (115, 439, 595, 626)
+Saved d3_video_frames.png at 300 dpi
+Video zero-based frame indices: (50, 125, 200)
+Saved metrics_table.md
+
+NIQE parameter SHA-256 (Get-FileHash -Algorithm SHA256): FA2AA4D12DD9595C3FB6BF8B4E1A15C79D5D1469238D0901C88DEAD195BE578D
+Final checks:
+PASS: D2 files, LOLv1 originals and both model weights match SHA-256 baselines
+PASS: 25 sources; license counts match D2 document
+PASS: 210 NIQE scores, 11 correct means/SDs; clean rerun matches every NIQE, PSNR, SSIM value
+PASS: five 300 dpi plots and four Demo screenshots
+PASS: scripts parse, all D3/D4/D6 document file links and headings resolve, metrics table matches

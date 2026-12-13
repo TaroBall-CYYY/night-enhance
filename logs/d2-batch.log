@@ -1,0 +1,298 @@
+PS> Get-FileHash -Algorithm SHA256 -LiteralPath data/zero_dcepp_epoch99.pth,data/sci_medium.pt
+
+Hash                                                             Path
+----                                                             ----
+CA8855B90DF9A80FA4195A831F33D3476B1964F787EB70602797C773067F3B84 C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\data\zero_dcepp_epoch99.pth
+4FF1E7E66E8F18114F790E5085CA4C936F0858E329E7AD1CB65B8AA09A9C6916 C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\data\sci_medium.pt
+
+
+PS> uv pip install --python .\.venv\Scripts\python.exe scikit-image==0.26.0 imageio-ffmpeg==0.6.0
+PS> .\.venv\Scripts\python.exe -u code/prepare_night.py --output data/night_road
+images/road_001.jpg | CC BY-SA 4.0 | Autoscheinwerfer beleuchtet Straße bei Nacht.jpg
+images/road_002.jpg | CC BY-SA 4.0 | Traffic at Night through Bus Front Window 2017.jpg
+images/road_003.jpg | CC BY-SA 4.0 | Traffic jam in Nairobi at night when it's raining.jpg
+images/road_004.jpg | CC0 | Berlin Dresselsteg utsikt 2026-03-25 natt img09.jpg
+Retry after HTTP Error 429: Too many requests (f061ab2): https://upload.wikimedia.org/wikipedia/commons/5/5f/A100Kaiserdamm.JPG
+Retry after HTTP Error 429: Too many requests (f061ab2): https://upload.wikimedia.org/wikipedia/commons/5/5f/A100Kaiserdamm.JPG
+images/road_005.jpg | Public domain | A100Kaiserdamm.JPG
+Retry after HTTP Error 429: Too many requests (f061ab2): https://upload.wikimedia.org/wikipedia/commons/a/a2/Rostock_riksvei_103_natt_2026-03-28.jpg
+Retry after HTTP Error 429: Too many requests (f061ab2): https://upload.wikimedia.org/wikipedia/commons/a/a2/Rostock_riksvei_103_natt_2026-03-28.jpg
+images/road_006.jpg | CC0 | Rostock riksvei 103 natt 2026-03-28.jpg
+Retry after HTTP Error 429: Too many requests (f061ab2): https://upload.wikimedia.org/wikipedia/commons/6/68/Wasserturm_Genthin%2C_B_107_Nacht_01.jpg
+Retry after HTTP Error 429: Too many requests (f061ab2): https://upload.wikimedia.org/wikipedia/commons/6/68/Wasserturm_Genthin%2C_B_107_Nacht_01.jpg
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\code\prepare_night.py", line 168, in <module>
+    main()
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\code\prepare_night.py", line 159, in main
+    rows = prepare_local(args.local, args.output) if args.local else prepare_commons(args.output)
+                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\code\prepare_night.py", line 107, in prepare_commons
+    payload = get_bytes(url)
+              ^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\code\prepare_night.py", line 61, in get_bytes
+    with urlopen(request, timeout=30) as response:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\urllib\request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\urllib\request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\urllib\request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\urllib\request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\urllib\request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "C:\Users\ASUS\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\urllib\request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+Commons originals returned HTTP 429. Retrying with 960 px Commons thumbnails for stills.
+PS> .\.venv\Scripts\python.exe -u code/prepare_night.py --output data/night_road
+images/road_001.jpg | CC BY-SA 4.0 | Autoscheinwerfer beleuchtet Straße bei Nacht.jpg
+images/road_002.jpg | CC BY-SA 4.0 | Traffic at Night through Bus Front Window 2017.jpg
+images/road_003.jpg | CC BY-SA 4.0 | Traffic jam in Nairobi at night when it's raining.jpg
+images/road_004.jpg | CC0 | Berlin Dresselsteg utsikt 2026-03-25 natt img09.jpg
+images/road_005.jpg | Public domain | A100Kaiserdamm.JPG
+images/road_006.jpg | CC0 | Rostock riksvei 103 natt 2026-03-28.jpg
+images/road_007.jpg | CC BY-SA 4.0 | Wasserturm Genthin, B 107 Nacht 01.jpg
+images/road_008.jpg | CC BY-SA 4.0 | BelvarosiFotoThalerTamas1.jpg
+images/road_009.jpg | CC BY-SA 3.0 | Bouchon nocturne, Sahloul, Sousse, 10 octobre 2016.jpg
+images/road_010.jpg | CC BY-SA 4.0 | Drivers are stuck in a traffic jam in Kigali on January 1, 2019. Emmanuel Kwizera.jpg
+images/road_011.jpg | CC BY-SA 4.0 | Eastern Dispersal Link Highway (JOHOR).jpg
+images/road_012.jpg | CC BY 4.0 | Kleinmachnow Bundesautobahn 115 lub 2025-04-17.jpg
+images/road_013.jpg | CC BY-SA 4.0 | Lars Checkpoint.jpg
+images/road_014.jpg | CC BY 2.0 | Traffic Jam (2576038416).jpg
+images/road_015.jpg | CC BY-SA 4.0 | Traffic Jam in Wuhan.jpg
+images/road_016.jpg | CC0 | Tunnel Pragsattel.jpg
+images/road_017.jpg | CC BY 2.0 | Midnight drive (4043433808).jpg
+images/road_018.jpg | CC BY-SA 2.0 | Odd one out, LED streetlight - geograph.org.uk - 2707148.jpg
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\code\prepare_night.py", line 171, in <module>
+    main()
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\code\prepare_night.py", line 162, in main
+    rows = prepare_local(args.local, args.output) if args.local else prepare_commons(args.output)
+                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\code\prepare_night.py", line 96, in prepare_commons
+    info = pages[f"File:{name}"]["imageinfo"][0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^
+KeyError: 'imageinfo'
+One Commons filename did not resolve. Replaced it with the verified Frankfurt listing.
+PS> .\.venv\Scripts\python.exe -u code/prepare_night.py --output data/night_road
+images/road_001.jpg | CC BY-SA 4.0 | Autoscheinwerfer beleuchtet Straße bei Nacht.jpg
+images/road_002.jpg | CC BY-SA 4.0 | Traffic at Night through Bus Front Window 2017.jpg
+images/road_003.jpg | CC BY-SA 4.0 | Traffic jam in Nairobi at night when it's raining.jpg
+images/road_004.jpg | CC0 | Berlin Dresselsteg utsikt 2026-03-25 natt img09.jpg
+images/road_005.jpg | Public domain | A100Kaiserdamm.JPG
+images/road_006.jpg | CC0 | Rostock riksvei 103 natt 2026-03-28.jpg
+images/road_007.jpg | CC BY-SA 4.0 | Wasserturm Genthin, B 107 Nacht 01.jpg
+images/road_008.jpg | CC BY-SA 4.0 | BelvarosiFotoThalerTamas1.jpg
+images/road_009.jpg | CC BY-SA 3.0 | Bouchon nocturne, Sahloul, Sousse, 10 octobre 2016.jpg
+images/road_010.jpg | CC BY-SA 4.0 | Drivers are stuck in a traffic jam in Kigali on January 1, 2019. Emmanuel Kwizera.jpg
+images/road_011.jpg | CC BY-SA 4.0 | Eastern Dispersal Link Highway (JOHOR).jpg
+images/road_012.jpg | CC BY 4.0 | Kleinmachnow Bundesautobahn 115 lub 2025-04-17.jpg
+images/road_013.jpg | CC BY-SA 4.0 | Lars Checkpoint.jpg
+images/road_014.jpg | CC BY 2.0 | Traffic Jam (2576038416).jpg
+images/road_015.jpg | CC BY-SA 4.0 | Traffic Jam in Wuhan.jpg
+images/road_016.jpg | CC0 | Tunnel Pragsattel.jpg
+images/road_017.jpg | CC BY 2.0 | Midnight drive (4043433808).jpg
+images/road_018.jpg | CC BY-SA 2.0 | Odd one out, LED streetlight - geograph.org.uk - 2707148.jpg
+images/road_019.jpg | CC BY 3.0 | Frankfurt Am Hauptbahnhof nachts.jpg
+images/road_020.jpg | Public domain | Gyoko Street at night.jpg
+images/road_021.jpg | CC0 | Avenida principal de noche.jpg
+images/road_022.jpg | CC BY-SA 4.0 | Bhubaneswar at night.JPG
+images/road_023.jpg | CC BY 3.0 | Car In The Night - panoramio.jpg
+images/road_024.jpg | CC BY-SA 2.0 | ON401 West near Exit 404 in Ajax Night (52852202110).jpg
+Retry after HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1): https://upload.wikimedia.org/wikipedia/commons/b/b7/Berlin_Bundesautobahn_100_2026-03-25_mov03.webm
+Retry after HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1): https://upload.wikimedia.org/wikipedia/commons/b/b7/Berlin_Bundesautobahn_100_2026-03-25_mov03.webm
+Traceback (most recent call last):
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\code\prepare_night.py", line 174, in <module>
+    main()
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\code\prepare_night.py", line 165, in main
+    rows = prepare_local(args.local, args.output) if args.local else prepare_commons(args.output)
+                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\code\prepare_night.py", line 112, in prepare_commons
+    payload = get_bytes(url)
+              ^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\.codex\.chatgpt-projects\g-p-6b1d310647f481919c20b3a921a0d279\night-enhance\code\prepare_night.py", line 61, in get_bytes
+    with urlopen(request, timeout=30) as response:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\urllib\request.py", line 215, in urlopen
+    return opener.open(url, data, timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\urllib\request.py", line 521, in open
+    response = meth(req, response)
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\urllib\request.py", line 630, in http_response
+    response = self.parent.error(
+               ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\urllib\request.py", line 559, in error
+    return self._call_chain(*args)
+           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ASUS\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\urllib\request.py", line 492, in _call_chain
+    result = func(*args)
+             ^^^^^^^^^^^
+  File "C:\Users\ASUS\AppData\Roaming\uv\python\cpython-3.12-windows-x86_64-none\Lib\urllib\request.py", line 639, in http_error_default
+    raise HTTPError(req.full_url, code, msg, hdrs, fp)
+urllib.error.HTTPError: HTTP Error 429: Too many requests - please contact noc@wikimedia.org to discuss a less disruptive approach or instead use thumbnail images in sizes listed on https://w.wiki/GHai. (0c640b1)
+Commons original video returned HTTP 429. Using the listed 480p VP9 derivative.
+PS> .\.venv\Scripts\python.exe -u code/prepare_night.py --output data/night_road
+images/road_001.jpg | CC BY-SA 4.0 | Autoscheinwerfer beleuchtet Straße bei Nacht.jpg
+images/road_002.jpg | CC BY-SA 4.0 | Traffic at Night through Bus Front Window 2017.jpg
+images/road_003.jpg | CC BY-SA 4.0 | Traffic jam in Nairobi at night when it's raining.jpg
+images/road_004.jpg | CC0 | Berlin Dresselsteg utsikt 2026-03-25 natt img09.jpg
+images/road_005.jpg | Public domain | A100Kaiserdamm.JPG
+images/road_006.jpg | CC0 | Rostock riksvei 103 natt 2026-03-28.jpg
+images/road_007.jpg | CC BY-SA 4.0 | Wasserturm Genthin, B 107 Nacht 01.jpg
+images/road_008.jpg | CC BY-SA 4.0 | BelvarosiFotoThalerTamas1.jpg
+images/road_009.jpg | CC BY-SA 3.0 | Bouchon nocturne, Sahloul, Sousse, 10 octobre 2016.jpg
+images/road_010.jpg | CC BY-SA 4.0 | Drivers are stuck in a traffic jam in Kigali on January 1, 2019. Emmanuel Kwizera.jpg
+images/road_011.jpg | CC BY-SA 4.0 | Eastern Dispersal Link Highway (JOHOR).jpg
+images/road_012.jpg | CC BY 4.0 | Kleinmachnow Bundesautobahn 115 lub 2025-04-17.jpg
+images/road_013.jpg | CC BY-SA 4.0 | Lars Checkpoint.jpg
+images/road_014.jpg | CC BY 2.0 | Traffic Jam (2576038416).jpg
+images/road_015.jpg | CC BY-SA 4.0 | Traffic Jam in Wuhan.jpg
+images/road_016.jpg | CC0 | Tunnel Pragsattel.jpg
+images/road_017.jpg | CC BY 2.0 | Midnight drive (4043433808).jpg
+images/road_018.jpg | CC BY-SA 2.0 | Odd one out, LED streetlight - geograph.org.uk - 2707148.jpg
+images/road_019.jpg | CC BY 3.0 | Frankfurt Am Hauptbahnhof nachts.jpg
+images/road_020.jpg | Public domain | Gyoko Street at night.jpg
+images/road_021.jpg | CC0 | Avenida principal de noche.jpg
+images/road_022.jpg | CC BY-SA 4.0 | Bhubaneswar at night.JPG
+images/road_023.jpg | CC BY 3.0 | Car In The Night - panoramio.jpg
+images/road_024.jpg | CC BY-SA 2.0 | ON401 West near Exit 404 in Ajax Night (52852202110).jpg
+videos/road_001.webm | CC0 | Berlin Bundesautobahn 100 2026-03-25 mov03.webm
+Wrote 25 source records to data\night_road\sources.csv
+PS> .\.venv\Scripts\python.exe -u code/batch_infer.py --device cuda
+PyTorch 2.9.1+cu128; OpenCV 5.1.0; CPU threads 4; warm-ups 3 per size
+GPU: NVIDIA GeForce RTX 5080
+lol: 15 images
+  zero_dcepp / cpu: 15 timed, outputs saved=False
+  sci / cpu: 15 timed, outputs saved=False
+  clahe / cpu: 15 timed, outputs saved=True
+  gamma / cpu: 15 timed, outputs saved=True
+  zero_dcepp / cuda: 15 timed, outputs saved=True
+  sci / cuda: 15 timed, outputs saved=True
+night: 24 images
+  zero_dcepp / cpu: 24 timed, outputs saved=False
+  sci / cpu: 24 timed, outputs saved=False
+  clahe / cpu: 24 timed, outputs saved=True
+  gamma / cpu: 24 timed, outputs saved=True
+  zero_dcepp / cuda: 24 timed, outputs saved=True
+  sci / cuda: 24 timed, outputs saved=True
+Video road_001.webm: 274 frames, 854x480, 25 fps, 4 MP4
+PS> .\.venv\Scripts\python.exe -u code/evaluate.py
+LOLv1: 60 metric rows and 4 method summaries
+  zero_dcepp: PSNR 15.354980 dB, SSIM 0.57255191
+  sci: PSNR 14.853783 dB, SSIM 0.52740639
+  clahe: PSNR 9.132289 dB, SSIM 0.35650691
+  gamma: PSNR 13.379904 dB, SSIM 0.59479983
+d2_lol_grid.png: 3 samples x 6 panels
+d2_night_grid.png: 3 samples x 5 panels
+
+D2 final verification (paste from project root in PowerShell):
+@'
+import csv
+from collections import Counter
+from hashlib import sha256
+from pathlib import Path
+import re
+from zipfile import ZipFile
+
+import imageio_ffmpeg as ff
+from PIL import Image
+
+methods = ('zero_dcepp', 'sci', 'clahe', 'gamma')
+night = Path('data/night_road')
+low = Path('data/lolv1/test/low')
+high = Path('data/lolv1/test/high')
+output = Path('results/d2')
+
+def rows(path):
+    with path.open(newline='', encoding='utf-8-sig') as file:
+        return list(csv.DictReader(file))
+
+def shape(path):
+    with Image.open(path) as image:
+        image.load()
+        return image.size
+
+weights = {
+    'zero_dcepp_epoch99.pth': 'ca8855b90df9a80fa4195a831f33d3476b1964f787eb70602797c773067f3b84',
+    'sci_medium.pt': '4ff1e7e66e8f18114f790e5085ca4c936f0858e329e7ad1cb65b8aa09a9c6916',
+}
+for name, expected in weights.items():
+    assert sha256((Path('data') / name).read_bytes()).hexdigest() == expected, name
+zip_path = Path('data/lolv1_test.zip')
+assert sha256(zip_path.read_bytes()).hexdigest() == 'd425ccb38436d2fd4b26783b0ff97b6fc14a34524c1924a7dc62e9c0d9c9f080'
+with ZipFile(zip_path) as archive:
+    original = {'/'.join(entry.split('/')[-2:]): entry for entry in archive.namelist() if entry.endswith('.png') and entry.split('/')[-2] in ('low', 'high') and '__MACOSX' not in entry}
+    assert len(original) == 30, len(original)
+    for key, entry in original.items():
+        assert (low.parent / key).read_bytes() == archive.read(entry), key
+lol_inputs = {path.stem: shape(path) for path in low.glob('*.png')}
+assert len(lol_inputs) == 15 and set(lol_inputs.values()) == {(600, 400)}
+assert lol_inputs == {path.stem: shape(path) for path in high.glob('*.png')}
+print('PASS: both weights, original LOLv1 ZIP, and all 30 unpacked originals')
+
+manifest = rows(night / 'sources.csv')
+assert Counter(row['kind'] for row in manifest) == {'image': 24, 'video': 1}
+assert len({row['local_path'] for row in manifest}) == len(manifest)
+assert all(row['creator'] and row['license_url'] and row['source_page'] and row['download_url'] and re.fullmatch(r'[a-f0-9]{64}', row['source_sha256']) and (night / row['local_path']).is_file() for row in manifest)
+licenses = Counter(row['license'].rsplit(' ', 1)[0] if row['license'].startswith('CC BY') else row['license'] for row in manifest)
+assert licenses == {'CC BY': 5, 'CC BY-SA': 13, 'CC0': 5, 'Public domain': 2}, licenses
+video_row = next(row for row in manifest if row['kind'] == 'video')
+video_source = night / video_row['local_path']
+assert sha256(video_source.read_bytes()).hexdigest() == video_row['source_sha256']
+night_inputs = {path.stem: shape(path) for path in (night / 'images').glob('*.jpg')}
+assert len(night_inputs) == 24 and max(max(size) for size in night_inputs.values()) <= 1280
+for method in methods:
+    for dataset, inputs in (('lol', lol_inputs), ('night', night_inputs)):
+        stored = {path.stem: shape(path) for path in (output / dataset / method).glob('*.png')}
+        assert stored == inputs, (method, dataset)
+print('PASS: 25 fully attributed sources, 60 LOLv1 outputs, and 96 road outputs')
+
+for path in [video_source, *(output / 'night' / f'{method}_road_001.mp4' for method in methods)]:
+    frames = ff.read_frames(str(path))
+    try:
+        metadata = next(frames)
+        assert metadata['size'] == (854, 480) and metadata['fps'] == 25.0, path
+        assert sum(1 for _ in frames) == 274, path
+    finally:
+        frames.close()
+assert len(list((output / 'night').glob('*.mp4'))) == 4
+print('PASS: source and four MP4 files, 274 frames at 854x480 and 25 fps each')
+
+metrics = rows(output / 'lol_metrics_per_image.csv')
+assert {(row['image'], row['method']) for row in metrics} == {(f'{stem}.png', method) for stem in lol_inputs for method in methods}
+assert len(metrics) == 60
+summary = rows(output / 'lol_metrics_summary.csv')
+assert len(summary) == 4 and {row['method'] for row in summary} == set(methods)
+assert all(int(row['n']) == 15 for row in summary)
+timings = rows(output / 'timings_per_image.csv')
+expected_groups = {(dataset, method, device): count for dataset, count in (('lol', 15), ('night', 24)) for method in methods for device in (('cpu', 'cuda') if method in methods[:2] else ('cpu',))}
+assert Counter((row['dataset'], row['method'], row['device']) for row in timings) == expected_groups
+assert len(timings) == 234 and all(float(row['elapsed_ms']) > 0 for row in timings)
+assert shape(Path('figures/d2_lol_grid.png')) == (1990, 766)
+assert shape(Path('figures/d2_night_grid.png')) == (1660, 766)
+print('PASS: metrics/timings CSVs (60/4/234 rows) and two PNG comparison grids')
+
+documents = ('docs/d1_data_and_weights.md', 'handoff/D1_handoff.md', 'docs/d2_night_samples.md', 'docs/d2_results.md', 'handoff/D2_handoff.md', 'checkpoints/P1.md')
+for name in documents:
+    doc = Path(name)
+    for target in re.findall(r'\]\(([^)]+)\)', doc.read_text(encoding='utf-8-sig')):
+        local = target.partition('#')[0]
+        if local and not local.startswith('https://'):
+            assert (doc.parent / local).exists(), (name, target)
+print('PASS: all six deliverable documents and their local links')
+'@ | .\.venv\Scripts\python.exe -
+
+Verification output:
+PASS: both weights, original LOLv1 ZIP, and all 30 unpacked originals
+PASS: 25 fully attributed sources, 60 LOLv1 outputs, and 96 road outputs
+PASS: source and four MP4 files, 274 frames at 854x480 and 25 fps each
+PASS: metrics/timings CSVs (60/4/234 rows) and two PNG comparison grids
+PASS: all six deliverable documents and their local links

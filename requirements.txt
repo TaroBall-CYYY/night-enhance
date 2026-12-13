@@ -1,0 +1,10 @@
+torch==2.9.1
+torchvision==0.24.1
+numpy==2.5.4
+pillow==13.0.0
+opencv-python==5.1.0.95
+scikit-image==0.26.0
+imageio-ffmpeg==0.6.0
+matplotlib==3.11.2
+pyiqa==0.1.17
+gradio==6.33.0

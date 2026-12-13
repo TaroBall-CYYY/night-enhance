@@ -1,0 +1,12 @@
+OS: Windows-11-10.0.22631-SP0
+Python: 3.12.13
+PyTorch: 2.9.1+cu128
+TorchVision: 0.24.1+cu128
+CUDA: 12.8
+cuDNN: 91002
+GPU: NVIDIA GeForce RTX 5080
+GPU capability: (12, 0)
+NumPy: 2.5.4
+Pillow: 13.0.0
+OpenCV: 5.1.0
+CUDA tensor check: passed

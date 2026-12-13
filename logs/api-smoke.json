@@ -1,0 +1,128 @@
+[
+  {
+    "case": "single road_001.jpg zero_dcepp",
+    "status": "PASS",
+    "sec": 0.49,
+    "note": "增强耗时 12.37 ms"
+  },
+  {
+    "case": "single road_001.jpg sci",
+    "status": "PASS",
+    "sec": 0.39,
+    "note": "增强耗时 3.77 ms"
+  },
+  {
+    "case": "single road_001.jpg clahe",
+    "status": "PASS",
+    "sec": 0.42,
+    "note": "增强耗时 3.67 ms"
+  },
+  {
+    "case": "single road_001.jpg gamma",
+    "status": "PASS",
+    "sec": 0.42,
+    "note": "增强耗时 3.16 ms"
+  },
+  {
+    "case": "single 1.png zero_dcepp",
+    "status": "PASS",
+    "sec": 0.22,
+    "note": "增强耗时 3.97 ms"
+  },
+  {
+    "case": "single 1.png sci",
+    "status": "PASS",
+    "sec": 0.2,
+    "note": "增强耗时 2.47 ms"
+  },
+  {
+    "case": "single 1.png clahe",
+    "status": "PASS",
+    "sec": 0.23,
+    "note": "增强耗时 1.29 ms"
+  },
+  {
+    "case": "single 1.png gamma",
+    "status": "PASS",
+    "sec": 0.25,
+    "note": "增强耗时 0.90 ms"
+  },
+  {
+    "case": "compare road_001.jpg",
+    "status": "PASS",
+    "sec": 0.49,
+    "note": "四种方法合计 23.52 ms"
+  },
+  {
+    "case": "compare 1.png",
+    "status": "PASS",
+    "sec": 0.32,
+    "note": "四种方法合计 8.88 ms"
+  },
+  {
+    "case": "video road_001 zero_dcepp",
+    "status": "PASS",
+    "sec": 2.71,
+    "note": "274 帧 · 2.52 秒 · 108.6 帧/秒 | bytes [4073052, 7134110]"
+  },
+  {
+    "case": "video road_001 sci",
+    "status": "PASS",
+    "sec": 2.28,
+    "note": "274 帧 · 2.06 秒 · 132.9 帧/秒 | bytes [4723509, 7807272]"
+  },
+  {
+    "case": "video road_001 clahe",
+    "status": "PASS",
+    "sec": 2.2,
+    "note": "274 帧 · 1.93 秒 · 142.0 帧/秒 | bytes [5117871, 8328496]"
+  },
+  {
+    "case": "video road_001 gamma",
+    "status": "PASS",
+    "sec": 2.09,
+    "note": "274 帧 · 1.86 秒 · 147.7 帧/秒 | bytes [3056618, 6133443]"
+  },
+  {
+    "case": "batch 5 imgs zero_dcepp",
+    "status": "PASS",
+    "sec": 0.7,
+    "note": "已处理 5 张 · 379.9 ms | ['001_road_001_zero_dcepp.png', '002_road_002_zero_dcepp.png']"
+  },
+  {
+    "case": "batch 5 imgs sci",
+    "status": "PASS",
+    "sec": 0.58,
+    "note": "已处理 5 张 · 346.7 ms | ['001_road_001_sci.png', '002_road_002_sci.png']"
+  },
+  {
+    "case": "batch 5 imgs clahe",
+    "status": "PASS",
+    "sec": 0.63,
+    "note": "已处理 5 张 · 322.1 ms | ['001_road_001_clahe.png', '002_road_002_clahe.png']"
+  },
+  {
+    "case": "batch 5 imgs gamma",
+    "status": "PASS",
+    "sec": 0.67,
+    "note": "已处理 5 张 · 325.6 ms | ['001_road_001_gamma.png', '002_road_002_gamma.png']"
+  },
+  {
+    "case": "single empty input",
+    "status": "PASS(expected error)",
+    "sec": 0.12,
+    "note": "AppError: 请上传图片或点击内置示例。"
+  },
+  {
+    "case": "single corrupt png",
+    "status": "PASS(expected error)",
+    "sec": 0.12,
+    "note": "AppError: The upstream Gradio app has raised an exception but has not enabled verbose error reporting. To enable, set show_error=True in launch()."
+  },
+  {
+    "case": "batch empty input",
+    "status": "PASS(expected error)",
+    "sec": 0.08,
+    "note": "AppError: 请上传多张图片或点击内置示例。"
+  }
+]
