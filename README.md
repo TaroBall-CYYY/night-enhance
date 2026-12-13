@@ -13,7 +13,7 @@
 | `figures/` | 对比图、300 dpi 图表和 Demo 截图 |
 | `docs/`、`logs/` | 实验说明和实际运行记录 |
 | `handoff/`、`checkpoints/` | 分阶段交接、汇报脚本和冻结记录 |
-| `report/` | 课程设计报告 Word、PDF 初稿和生成脚本 |
+| `report/` | 课程设计报告审阅版、配图、初稿和生成脚本 |
 
 ## Windows 安装
 
@@ -73,7 +73,11 @@ uv pip check --python .\.venv\Scripts\python.exe
 
 ## 编辑课程报告
 
-可直接编辑 `report/课程设计报告_初稿.docx`。如需用已保存的实验结果重新生成 Word，请准备课程答题纸并运行以下命令。命令会覆盖报告初稿。
+请在 [审阅版 Word](report/课程设计报告_审阅版.docx) 上继续编辑，提交前补齐文末姓名、学号并核实分工与 AI 使用说明。编辑后请同步导出 PDF。
+
+制作 10 分钟课程设计 PPT 可参考[审阅版 PDF](report/课程设计报告_审阅版.pdf) 第 6–10 页。第 8–9 页的[坪山实拍对比](report/figures/local.jpg)、[局部放大](report/figures/detail.jpg)和[过度增强案例](report/figures/bad.jpg)可直接插入幻灯片。其他图表见 [figures](figures/)。请保留素材署名，另说明成员分工。坪山实拍为单张 CPU 补测，105.4 帧/秒来自 RTX 5080 处理 854 × 480 视频的独立测试。
+
+以下脚本仅生成旧版初稿，不含审阅版新增实验与分析。如需用已保存的实验结果重新生成 Word，请准备课程答题纸并运行以下命令。命令会覆盖报告初稿。
 
 ```powershell
 uv run --no-project --with python-docx --with pillow python report/build_report.py --template "路径\课程专用答题纸.docx"
